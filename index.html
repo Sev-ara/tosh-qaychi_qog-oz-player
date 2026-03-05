@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tosh Qaychi Qog'oz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button class="theme-toggle" id="themeToggle">🌙</button>
+
+    <div class="container">
+        <h1 class="game-title">Tosh Qaychi Qog'oz</h1>
+
+        <!-- Score Board -->
+        <div class="scoreboard">
+            <div class="score-box">
+                <span class="score-label">Sen</span>
+                <span class="score-num" id="playerScore">0</span>
+            </div>
+            <div class="score-box draw">
+                <span class="score-label">Durrang</span>
+                <span class="score-num" id="drawScore">0</span>
+            </div>
+            <div class="score-box">
+                <span class="score-label">Bot</span>
+                <span class="score-num" id="botScore">0</span>
+            </div>
+        </div>
+
+        <!-- Result -->
+        <div class="result" id="result">
+            <h2 id="resultText">Tanlang!</h2>
+        </div>
+
+        <!-- Selection Display -->
+        <div class="selection">
+            <div class="combination player-side">
+                <img class="player-img choice-img" id="playerImg" src="" alt="Sen">
+                <span class="side-label">Sen</span>
+            </div>
+            <div class="vs-box" id="vs">VS</div>
+            <div class="combination bot-side">
+                <img class="bot-img choice-img" id="botImg" src="./qogoz.png" alt="Bot">
+                <span class="side-label">Bot</span>
+            </div>
+        </div>
+
+        <!-- Animation Area -->
+        <div class="shake-area" id="shakeArea">
+            <div class="shake-hand" id="shakeHand">✊</div>
+            <div class="countdown" id="countdown"></div>
+        </div>
+
+        <!-- Game Buttons -->
+        <div class="game-buttons">
+            <button class="btn-choice" data-choice="qaychi" title="Qaychi">
+                <img src="" class="choice-icon" id="qaychiBtnImg" alt="Qaychi">
+                <span>Qaychi</span>
+            </button>
+            <button class="btn-choice" data-choice="qogoz" title="Qog'oz">
+                <img src="" class="choice-icon" id="qogozBtnImg" alt="Qog'oz">
+                <span>Qog'oz</span>
+            </button>
+            <button class="btn-choice" data-choice="tosh" title="Tosh">
+                <img src="" class="choice-icon" id="toshBtnImg" alt="Tosh">
+                <span>Tosh</span>
+            </button>
+        </div>
+
+        <!-- Restart -->
+        <button class="restart-btn" id="restartBtn">🔄 Qayta boshlash</button>
+    </div>
+
+    <script src="js.js"></script>
+</body>
+</html>
